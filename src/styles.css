@@ -1,0 +1,19 @@
+:root {
+  color: #1a1a1a;
+  background: #f6f3ef;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f6f3ef;
+}
+
+button, textarea, input, select {
+  font: inherit;
+}
